@@ -27,3 +27,24 @@ myfruits = list(myfruits)
 myfruits.pop()
 myfruits = tuple(myfruits)
 print(myfruits)
+
+
+#if you want to updated or change the values of the list then you need to convert to list and then add elements and change it to tuple 
+#for example: 
+
+def updated_tuple(element_tuple : tuple,item : str) -> tuple:
+    if element_tuple != False and item != False:
+        element_tuple = list(element_tuple) 
+        element_tuple.append(item)
+        element_tuple = tuple(element_tuple)
+        print("Element is updated to tuple!")
+        return element_tuple
+    else:
+        print("Element and tuple should be present in order to execute the updation of the tuple!")
+        return element_tuple
+
+
+def main():
+    print(updated_tuple(("Apple","Orange","Banana"),item="Pineapple"))
+
+main()
